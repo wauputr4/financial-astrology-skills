@@ -1,0 +1,13 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Financial Research",
+      "description": "Open Agent Skills for exploratory market-cycle research with astrological aspect event studies.",
+      "skills": [
+        "financial-astrology-pattern-search"
+      ]
+    }
+  ]
+}

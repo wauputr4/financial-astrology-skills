@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "organization": "Wauputra Research",
+  "date": "June 2026",
+  "abstract": "A portable Agent Skill for exploratory event studies of astrological aspects and financial market returns. It helps agents test candidate pressure-trigger-release cycles across assets using hermetic-alpha-library while enforcing train/test validation and anti-overfitting rules.",
+  "references": [
+    "https://github.com/wauputr4/hermetic-alpha-library",
+    "https://agentskills.io/specification",
+    "https://skills.sh"
+  ]
+}
