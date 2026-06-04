@@ -2,9 +2,9 @@
 
 Open Agent Skills for exploratory financial astrology research across crypto, equities, ETFs, commodities, FX, and other investment assets.
 
-[![skills.sh](https://skills.sh/b/wauputr4/financial-astrology-skills)](https://skills.sh/wauputr4/financial-astrology-skills)
-
 This repository packages a reusable agent skill for finding astrological aspect-cycle patterns in market data using [`hermetic-alpha-library`](https://github.com/wauputr4/hermetic-alpha-library).
+
+> skills.sh directory listing is pending indexing. The skill is already installable through the open `skills` CLI with `npx skills add wauputr4/financial-astrology-skills`.
 
 > Not financial advice. These skills are for exploratory event studies, hypothesis generation, and reproducible research workflows. They do not produce standalone trading signals.
 
