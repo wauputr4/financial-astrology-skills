@@ -58,4 +58,4 @@ Use this structure for concise research reports.
 Disclaimer: This is exploratory research, not financial advice or a standalone trading signal.
 ```
 
-For Indonesian/Wau-style writing, keep it casual, use `gw/Lo` naturally, and explain why the test is interesting even for skeptics. Avoid SEO-like or overly academic prose unless the user asks for a paper.
+For casual Indonesian writing, keep it natural, use `gw/Lo` only if it matches the requested voice, and explain why the test is interesting even for skeptics. Avoid SEO-like or overly academic prose unless the user asks for a paper.
